@@ -201,6 +201,15 @@
    "filterable": false
   },
   {
+   "key": "csp_1080zyk4_com",
+   "name": "🎬优质资源",
+   "type": "cms",
+   "api": "https://api.yzzy-api.com/inc/apijson.php",
+   "searchable": false,
+   "quickSearch": false,
+   "filterable": false
+  },
+  {
    "key": "csp_yayazy3_com",
    "name": "🎬鸭鸭资源",
    "type": "cms",
