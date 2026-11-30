@@ -32,16 +32,6 @@
    "detail": "https://ikunzy.com"
   },
   {
-   "key": "csp_dyttzyapi_com",
-   "name": "🎬电影天堂",
-   "type": 1,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "http://caiji.dyttzyapi.com"
-  },
-  {
    "key": "csp_www_maoyanzy_com",
    "name": "🎬猫眼资源",
    "type": 1,
@@ -50,16 +40,6 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://www.maoyanzy.com"
-  },
-  {
-   "key": "csp_cj_lzcaiji_com",
-   "name": "🎬量子资源",
-   "type": 1,
-   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://cj.lzcaiji.com"
   },
   {
    "key": "csp_360zy_com",
@@ -172,16 +152,6 @@
    "detail": "https://caiji.moduapi.cc"
   },
   {
-   "key": "csp_www_ryzyw_com",
-   "name": "🎬如意资源",
-   "type": 1,
-   "api": "https://cj.rycjapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://www.ryzyw.com"
-  },
-  {
    "key": "csp_www_haohuazy_com",
    "name": "🎬豪华资源",
    "type": 1,
@@ -190,16 +160,6 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://www.haohuazy.com"
-  },
-  {
-   "key": "csp_lzizy_net",
-   "name": "🎬量子影视",
-   "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://lzizy.net"
   },
   {
    "key": "csp_zuidazy_co",
