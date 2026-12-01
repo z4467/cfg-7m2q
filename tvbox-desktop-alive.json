@@ -30,6 +30,15 @@
    "filterable": false
   },
   {
+   "key": "csp_dyttzyapi_com",
+   "name": "🎬电影天堂",
+   "type": "cms",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
    "key": "csp_www_maoyanzy_com",
    "name": "🎬猫眼资源",
    "type": "cms",
@@ -61,15 +70,6 @@
    "name": "🎬非凡资源",
    "type": "cms",
    "api": "https://api.ffzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_bfzy_tv",
-   "name": "🎬暴风资源",
-   "type": "cms",
-   "api": "https://bfzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -133,6 +133,15 @@
    "name": "🎬魔都动漫",
    "type": "cms",
    "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_www_ryzyw_com",
+   "name": "🎬如意资源",
+   "type": "cms",
+   "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -387,15 +396,6 @@
    "api": "https://ckzy.me/api.php/provide/vod",
    "searchable": false,
    "quickSearch": false,
-   "filterable": false
-  },
-  {
-   "key": "csp_souavzyw_com",
-   "name": "🔞souavZY",
-   "type": "cms",
-   "api": "https://api.souavzyw.net/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
    "filterable": false
   },
   {
