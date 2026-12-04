@@ -3,15 +3,6 @@
  "name": "TVBox Desktop 电脑端配置（LunaTV 转换）",
  "sites": [
   {
-   "key": "csp_iqiyizyapi_com",
-   "name": "🎬-爱奇艺-",
-   "type": "cms",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_mtzy_me",
    "name": "🎬茅台资源",
    "type": "cms",
@@ -39,19 +30,28 @@
    "filterable": false
   },
   {
-   "key": "csp_zuida_xyz",
-   "name": "🎬最大资源",
+   "key": "csp_cj_lzcaiji_com",
+   "name": "🎬量子资源",
    "type": "cms",
-   "api": "https://api.zuidapi.com/api.php/provide/vod",
+   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
   },
   {
-   "key": "csp_wujinzy_me",
-   "name": "🎬无尽资源",
+   "key": "csp_360zy_com",
+   "name": "🎬360 资源",
    "type": "cms",
-   "api": "https://api.wujinapi.me/api.php/provide/vod",
+   "api": "https://360zyzz.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_zuida_xyz",
+   "name": "🎬最大资源",
+   "type": "cms",
+   "api": "https://api.zuidapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -75,10 +75,28 @@
    "filterable": false
   },
   {
+   "key": "csp_jinyingzy_com",
+   "name": "🎬金鹰点播",
+   "type": "cms",
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
    "key": "csp_api_ukuapi88_com",
    "name": "🎬U酷影视",
    "type": "cms",
    "api": "https://api.ukuapi88.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_api_guangsuapi_com",
+   "name": "🎬光速资源",
+   "type": "cms",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -102,6 +120,24 @@
    "filterable": false
   },
   {
+   "key": "csp_www_haohuazy_com",
+   "name": "🎬豪华资源",
+   "type": "cms",
+   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_lzizy_net",
+   "name": "🎬量子影视",
+   "type": "cms",
+   "api": "https://cj.lziapi.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
    "key": "csp_zuidazy_co",
    "name": "🎬最大点播",
    "type": "cms",
@@ -111,12 +147,12 @@
    "filterable": false
   },
   {
-   "key": "csp_wujinzy_com",
-   "name": "🎬无尽影视",
+   "key": "csp_www_huyaapi_com",
+   "name": "🎬虎牙资源",
    "type": "cms",
-   "api": "https://api.wujinapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
+   "api": "https://www.huyaapi.com/api.php/provide/vod",
+   "searchable": false,
+   "quickSearch": false,
    "filterable": false
   },
   {
@@ -360,6 +396,15 @@
    "api": "https://www.kxgav.com/api/json.php",
    "searchable": false,
    "quickSearch": false,
+   "filterable": false
+  },
+  {
+   "key": "csp_xingba111_com",
+   "name": "🔞杏吧资源",
+   "type": "cms",
+   "api": "https://xingba222.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
    "filterable": false
   },
   {
