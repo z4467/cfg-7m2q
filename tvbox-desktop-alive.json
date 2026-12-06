@@ -219,15 +219,6 @@
    "filterable": false
   },
   {
-   "key": "csp_1080zyk4_com",
-   "name": "🎬优质资源",
-   "type": "cms",
-   "api": "https://api.yzzy-api.com/inc/apijson.php",
-   "searchable": false,
-   "quickSearch": false,
-   "filterable": false
-  },
-  {
    "key": "csp_www_huyaapi_com",
    "name": "🎬虎牙资源",
    "type": "cms",
@@ -322,15 +313,6 @@
    "name": "🔞小鸡资源",
    "type": "cms",
    "api": "https://api.xiaojizy.live/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_hsckzy_xyz",
-   "name": "🔞黄色仓库",
-   "type": "cms",
-   "api": "https://hsckzy.xyz/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
