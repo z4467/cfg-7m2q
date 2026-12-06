@@ -352,6 +352,16 @@
    "detail": "https://xiaojizy.live"
   },
   {
+   "key": "csp_hsckzy_xyz",
+   "name": "🔞黄色仓库",
+   "type": 1,
+   "api": "https://hsckzy.xyz/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://hsckzy.xyz"
+  },
+  {
    "key": "csp_apidanaizi_com",
    "name": "🔞-大奶子-",
    "type": 1,
