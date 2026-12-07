@@ -48,15 +48,6 @@
    "filterable": false
   },
   {
-   "key": "csp_cj_lzcaiji_com",
-   "name": "🎬量子资源",
-   "type": "cms",
-   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_360zy_com",
    "name": "🎬360 资源",
    "type": "cms",
@@ -70,15 +61,6 @@
    "name": "🎬魔都资源",
    "type": "cms",
    "api": "https://www.mdzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_ffzyapi_com",
-   "name": "🎬非凡资源",
-   "type": "cms",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -174,28 +156,10 @@
    "filterable": false
   },
   {
-   "key": "csp_www_ryzyw_com",
-   "name": "🎬如意资源",
-   "type": "cms",
-   "api": "https://cj.rycjapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_www_haohuazy_com",
    "name": "🎬豪华资源",
    "type": "cms",
    "api": "https://hhzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_lzizy_net",
-   "name": "🎬量子影视",
-   "type": "cms",
-   "api": "https://cj.lziapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -216,6 +180,15 @@
    "api": "https://api.wujinapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_1080zyk4_com",
+   "name": "🎬优质资源",
+   "type": "cms",
+   "api": "https://api.yzzy-api.com/inc/apijson.php",
+   "searchable": false,
+   "quickSearch": false,
    "filterable": false
   },
   {
@@ -313,15 +286,6 @@
    "name": "🔞小鸡资源",
    "type": "cms",
    "api": "https://api.xiaojizy.live/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_hsckzy_xyz",
-   "name": "🔞黄色仓库",
-   "type": "cms",
-   "api": "https://hsckzy.xyz/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
