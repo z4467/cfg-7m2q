@@ -30,15 +30,6 @@
    "filterable": false
   },
   {
-   "key": "csp_dyttzyapi_com",
-   "name": "🎬电影天堂",
-   "type": "cms",
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_www_maoyanzy_com",
    "name": "🎬猫眼资源",
    "type": "cms",
@@ -255,15 +246,6 @@
    "filterable": false
   },
   {
-   "key": "csp_apiyutu_com",
-   "name": "🔞玉兔资源",
-   "type": "cms",
-   "api": "https://apiyutu.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_fhapi9_com",
    "name": "🔞番号资源",
    "type": "cms",
@@ -273,19 +255,19 @@
    "filterable": false
   },
   {
-   "key": "csp_apilsbzy1_com",
-   "name": "🔞-老色逼-",
+   "key": "csp_xiaojizy_live",
+   "name": "🔞小鸡资源",
    "type": "cms",
-   "api": "https://apilsbzy1.com/api.php/provide/vod",
+   "api": "https://api.xiaojizy.live/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
   },
   {
-   "key": "csp_xiaojizy_live",
-   "name": "🔞小鸡资源",
+   "key": "csp_hsckzy_xyz",
+   "name": "🔞黄色仓库",
    "type": "cms",
-   "api": "https://api.xiaojizy.live/provide/vod",
+   "api": "https://hsckzy.xyz/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false

@@ -32,16 +32,6 @@
    "detail": "https://ikunzy.com"
   },
   {
-   "key": "csp_dyttzyapi_com",
-   "name": "🎬电影天堂",
-   "type": 1,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "http://caiji.dyttzyapi.com"
-  },
-  {
    "key": "csp_www_maoyanzy_com",
    "name": "🎬猫眼资源",
    "type": 1,
@@ -282,16 +272,6 @@
    "detail": "https://155zy2.com"
   },
   {
-   "key": "csp_apiyutu_com",
-   "name": "🔞玉兔资源",
-   "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://apiyutu.com"
-  },
-  {
    "key": "csp_fhapi9_com",
    "name": "🔞番号资源",
    "type": 1,
@@ -302,16 +282,6 @@
    "detail": "http://fhapi9.com"
   },
   {
-   "key": "csp_apilsbzy1_com",
-   "name": "🔞-老色逼-",
-   "type": 1,
-   "api": "https://apilsbzy1.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://apilsbzy1.com"
-  },
-  {
    "key": "csp_xiaojizy_live",
    "name": "🔞小鸡资源",
    "type": 1,
@@ -320,6 +290,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://xiaojizy.live"
+  },
+  {
+   "key": "csp_hsckzy_xyz",
+   "name": "🔞黄色仓库",
+   "type": 1,
+   "api": "https://hsckzy.xyz/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://hsckzy.xyz"
   },
   {
    "key": "csp_apidanaizi_com",
