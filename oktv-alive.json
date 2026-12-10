@@ -12,6 +12,16 @@
    "detail": "https://iqiyizyapi.com"
   },
   {
+   "key": "csp_mtzy_me",
+   "name": "🎬茅台资源",
+   "type": 1,
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://mtzy.me"
+  },
+  {
    "key": "csp_ikunzy_com",
    "name": "🎬iKun资源",
    "type": 1,
@@ -22,16 +32,6 @@
    "detail": "https://ikunzy.com"
   },
   {
-   "key": "csp_dyttzyapi_com",
-   "name": "🎬电影天堂",
-   "type": 1,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "http://caiji.dyttzyapi.com"
-  },
-  {
    "key": "csp_www_maoyanzy_com",
    "name": "🎬猫眼资源",
    "type": 1,
@@ -40,6 +40,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://www.maoyanzy.com"
+  },
+  {
+   "key": "csp_cj_lzcaiji_com",
+   "name": "🎬量子资源",
+   "type": 1,
+   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://cj.lzcaiji.com"
   },
   {
    "key": "csp_360zy_com",
@@ -72,6 +82,16 @@
    "detail": "https://bfzy.tv"
   },
   {
+   "key": "csp_zuida_xyz",
+   "name": "🎬最大资源",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://zuida.xyz"
+  },
+  {
    "key": "csp_wujinzy_me",
    "name": "🎬无尽资源",
    "type": 1,
@@ -80,26 +100,6 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://wujinzy.com"
-  },
-  {
-   "key": "csp_xinlangapi_com",
-   "name": "🎬新浪资源",
-   "type": 1,
-   "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://xinlangapi.com"
-  },
-  {
-   "key": "csp_www_subozy_com",
-   "name": "🎬速播资源",
-   "type": 1,
-   "api": "https://subocaiji.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://www.subozy.com"
   },
   {
    "key": "csp_jinyingzy_com",
@@ -122,26 +122,6 @@
    "detail": "https://www.ukuzy.com"
   },
   {
-   "key": "csp_api_guangsuapi_com",
-   "name": "🎬光速资源",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://api.guangsuapi.com"
-  },
-  {
-   "key": "csp_www_hongniuzy_com",
-   "name": "🎬红牛资源",
-   "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://www.hongniuzy.com"
-  },
-  {
    "key": "csp_caiji_moduapi_cc",
    "name": "🎬魔都动漫",
    "type": 1,
@@ -152,24 +132,14 @@
    "detail": "https://caiji.moduapi.cc"
   },
   {
-   "key": "csp_www_ryzyw_com",
-   "name": "🎬如意资源",
+   "key": "csp_zuidazy_co",
+   "name": "🎬最大点播",
    "type": 1,
-   "api": "https://cj.rycjapi.com/api.php/provide/vod",
+   "api": "https://zuidazy.me/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "detail": "https://www.ryzyw.com"
-  },
-  {
-   "key": "csp_www_haohuazy_com",
-   "name": "🎬豪华资源",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://www.haohuazy.com"
+   "detail": "https://zuidazy.co"
   },
   {
    "key": "csp_wujinzy_com",
@@ -200,6 +170,26 @@
    "quickSearch": 0,
    "filterable": 0,
    "detail": "https://www.huyaapi.com"
+  },
+  {
+   "key": "csp_yayazy3_com",
+   "name": "🎬鸭鸭资源",
+   "type": 1,
+   "api": "https://cj.yayazy.net/api.php/provide/vod",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "detail": "https://yayazy3.com"
+  },
+  {
+   "key": "csp_suonizy_net",
+   "name": "🎬索尼资源",
+   "type": 1,
+   "api": "https://suoniapi.com/api.php/provide/vod",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "detail": "https://suonizy.net"
   },
   {
    "key": "csp_kuaichezy_com",
@@ -272,14 +262,14 @@
    "detail": "https://apilsbzy1.com"
   },
   {
-   "key": "csp_hsckzy_xyz",
-   "name": "🔞黄色仓库",
+   "key": "csp_xiaojizy_live",
+   "name": "🔞小鸡资源",
    "type": 1,
-   "api": "https://hsckzy.xyz/api.php/provide/vod",
+   "api": "https://api.xiaojizy.live/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "detail": "https://hsckzy.xyz"
+   "detail": "https://xiaojizy.live"
   },
   {
    "key": "csp_apidanaizi_com",
@@ -300,6 +290,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://jkunzyapi.com"
+  },
+  {
+   "key": "csp_lbapi9_com",
+   "name": "🔞乐播资源",
+   "type": 1,
+   "api": "https://lbapi9.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://lbapi9.com"
   },
   {
    "key": "csp_naixxzy_com",
@@ -430,6 +430,16 @@
    "quickSearch": 0,
    "filterable": 0,
    "detail": "https://www.kxgav.com"
+  },
+  {
+   "key": "csp_xingba111_com",
+   "name": "🔞杏吧资源",
+   "type": 1,
+   "api": "https://xingba222.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://xingba111.com"
   },
   {
    "key": "csp_aosikazy_com",
