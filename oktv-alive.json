@@ -22,14 +22,14 @@
    "detail": "https://mtzy.me"
   },
   {
-   "key": "csp_dyttzyapi_com",
-   "name": "🎬电影天堂",
+   "key": "csp_ikunzy_com",
+   "name": "🎬iKun资源",
    "type": 1,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+   "api": "https://ikunzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "detail": "http://caiji.dyttzyapi.com"
+   "detail": "https://ikunzy.com"
   },
   {
    "key": "csp_www_maoyanzy_com",
@@ -60,6 +60,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://360zy.com"
+  },
+  {
+   "key": "csp_www_moduzy_net",
+   "name": "🎬魔都资源",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://www.moduzy.net"
   },
   {
    "key": "csp_ffzyapi_com",
@@ -160,6 +170,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://www.hongniuzy.com"
+  },
+  {
+   "key": "csp_caiji_moduapi_cc",
+   "name": "🎬魔都动漫",
+   "type": 1,
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://caiji.moduapi.cc"
   },
   {
    "key": "csp_www_ryzyw_com",

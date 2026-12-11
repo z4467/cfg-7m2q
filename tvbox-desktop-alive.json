@@ -21,10 +21,10 @@
    "filterable": false
   },
   {
-   "key": "csp_dyttzyapi_com",
-   "name": "🎬电影天堂",
+   "key": "csp_ikunzy_com",
+   "name": "🎬iKun资源",
    "type": "cms",
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+   "api": "https://ikunzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -52,6 +52,15 @@
    "name": "🎬360 资源",
    "type": "cms",
    "api": "https://360zyzz.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_www_moduzy_net",
+   "name": "🎬魔都资源",
+   "type": "cms",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -142,6 +151,15 @@
    "name": "🎬红牛资源",
    "type": "cms",
    "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_caiji_moduapi_cc",
+   "name": "🎬魔都动漫",
+   "type": "cms",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
