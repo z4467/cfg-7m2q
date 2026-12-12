@@ -32,6 +32,16 @@
    "detail": "https://ikunzy.com"
   },
   {
+   "key": "csp_dyttzyapi_com",
+   "name": "🎬电影天堂",
+   "type": 1,
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "http://caiji.dyttzyapi.com"
+  },
+  {
    "key": "csp_www_maoyanzy_com",
    "name": "🎬猫眼资源",
    "type": 1,
@@ -350,16 +360,6 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://xiaojizy.live"
-  },
-  {
-   "key": "csp_hsckzy_xyz",
-   "name": "🔞黄色仓库",
-   "type": 1,
-   "api": "https://hsckzy.xyz/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://hsckzy.xyz"
   },
   {
    "key": "csp_apidanaizi_com",
