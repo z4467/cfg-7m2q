@@ -12,15 +12,6 @@
    "filterable": false
   },
   {
-   "key": "csp_mtzy_me",
-   "name": "🎬茅台资源",
-   "type": "cms",
-   "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_ikunzy_com",
    "name": "🎬iKun资源",
    "type": "cms",
@@ -34,24 +25,6 @@
    "name": "🎬电影天堂",
    "type": "cms",
    "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_www_maoyanzy_com",
-   "name": "🎬猫眼资源",
-   "type": "cms",
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_cj_lzcaiji_com",
-   "name": "🎬量子资源",
-   "type": "cms",
-   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -192,15 +165,6 @@
    "filterable": false
   },
   {
-   "key": "csp_lzizy_net",
-   "name": "🎬量子影视",
-   "type": "cms",
-   "api": "https://cj.lziapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_zuidazy_co",
    "name": "🎬最大点播",
    "type": "cms",
@@ -322,6 +286,15 @@
    "name": "🔞小鸡资源",
    "type": "cms",
    "api": "https://api.xiaojizy.live/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_hsckzy_xyz",
+   "name": "🔞黄色仓库",
+   "type": "cms",
+   "api": "https://hsckzy.xyz/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
