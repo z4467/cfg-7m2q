@@ -1,9 +1,9 @@
 {
- "updated_utc": "2026-12-17 13:12:57 UTC",
+ "updated_utc": "2026-12-17 22:08:44 UTC",
  "total": 69,
- "alive": 55,
- "fty_sites": 50,
- "tv_all": 118,
+ "alive": 48,
+ "fty_sites": 49,
+ "tv_all": 117,
  "include_adult": true,
  "sources": [
   "https://raw.githubusercontent.com/hafrey1/LunaTV-config/main/LunaTV-config.json",
