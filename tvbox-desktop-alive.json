@@ -48,19 +48,19 @@
    "filterable": false
   },
   {
-   "key": "csp_cj_lzcaiji_com",
-   "name": "🎬量子资源",
+   "key": "csp_360zy_com",
+   "name": "🎬360 资源",
    "type": "cms",
-   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+   "api": "https://360zyzz.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
   },
   {
-   "key": "csp_360zy_com",
-   "name": "🎬360 资源",
+   "key": "csp_jszyapi_com",
+   "name": "🎬极速资源",
    "type": "cms",
-   "api": "https://360zyzz.com/api.php/provide/vod",
+   "api": "https://jszyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -79,6 +79,15 @@
    "name": "🎬非凡资源",
    "type": "cms",
    "api": "https://api.ffzyapi.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_bfzy_tv",
+   "name": "🎬暴风资源",
+   "type": "cms",
+   "api": "https://bfzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -165,28 +174,10 @@
    "filterable": false
   },
   {
-   "key": "csp_www_ryzyw_com",
-   "name": "🎬如意资源",
-   "type": "cms",
-   "api": "https://cj.rycjapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_www_haohuazy_com",
    "name": "🎬豪华资源",
    "type": "cms",
    "api": "https://hhzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_lzizy_net",
-   "name": "🎬量子影视",
-   "type": "cms",
-   "api": "https://cj.lziapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -207,15 +198,6 @@
    "api": "https://api.wujinapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_www_huyaapi_com",
-   "name": "🎬虎牙资源",
-   "type": "cms",
-   "api": "https://www.huyaapi.com/api.php/provide/vod",
-   "searchable": false,
-   "quickSearch": false,
    "filterable": false
   },
   {
