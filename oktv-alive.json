@@ -42,16 +42,6 @@
    "detail": "http://caiji.dyttzyapi.com"
   },
   {
-   "key": "csp_www_maoyanzy_com",
-   "name": "🎬猫眼资源",
-   "type": 1,
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://www.maoyanzy.com"
-  },
-  {
    "key": "csp_cj_lzcaiji_com",
    "name": "🎬量子资源",
    "type": 1,
@@ -90,6 +80,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://www.moduzy.net"
+  },
+  {
+   "key": "csp_ffzyapi_com",
+   "name": "🎬非凡资源",
+   "type": 1,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://cj.ffzyapi.com"
   },
   {
    "key": "csp_bfzy_tv",

@@ -39,15 +39,6 @@
    "filterable": false
   },
   {
-   "key": "csp_www_maoyanzy_com",
-   "name": "🎬猫眼资源",
-   "type": "cms",
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_cj_lzcaiji_com",
    "name": "🎬量子资源",
    "type": "cms",
@@ -79,6 +70,15 @@
    "name": "🎬魔都资源",
    "type": "cms",
    "api": "https://www.mdzyapi.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_ffzyapi_com",
+   "name": "🎬非凡资源",
+   "type": "cms",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
