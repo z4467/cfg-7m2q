@@ -32,16 +32,6 @@
    "detail": "http://caiji.dyttzyapi.com"
   },
   {
-   "key": "csp_www_maoyanzy_com",
-   "name": "🎬猫眼资源",
-   "type": 1,
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://www.maoyanzy.com"
-  },
-  {
    "key": "csp_cj_lzcaiji_com",
    "name": "🎬量子资源",
    "type": 1,
@@ -60,6 +50,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://360zy.com"
+  },
+  {
+   "key": "csp_jszyapi_com",
+   "name": "🎬极速资源",
+   "type": 1,
+   "api": "https://jszyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://jszyapi.com"
   },
   {
    "key": "csp_www_moduzy_net",
@@ -102,6 +102,26 @@
    "detail": "https://wujinzy.com"
   },
   {
+   "key": "csp_xinlangapi_com",
+   "name": "🎬新浪资源",
+   "type": 1,
+   "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://xinlangapi.com"
+  },
+  {
+   "key": "csp_www_subozy_com",
+   "name": "🎬速播资源",
+   "type": 1,
+   "api": "https://subocaiji.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://www.subozy.com"
+  },
+  {
    "key": "csp_jinyingzy_com",
    "name": "🎬金鹰点播",
    "type": 1,
@@ -122,6 +142,26 @@
    "detail": "https://www.ukuzy.com"
   },
   {
+   "key": "csp_api_guangsuapi_com",
+   "name": "🎬光速资源",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://api.guangsuapi.com"
+  },
+  {
+   "key": "csp_www_hongniuzy_com",
+   "name": "🎬红牛资源",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://www.hongniuzy.com"
+  },
+  {
    "key": "csp_caiji_moduapi_cc",
    "name": "🎬魔都动漫",
    "type": 1,
@@ -140,6 +180,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://www.ryzyw.com"
+  },
+  {
+   "key": "csp_www_haohuazy_com",
+   "name": "🎬豪华资源",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://www.haohuazy.com"
   },
   {
    "key": "csp_lzizy_net",
