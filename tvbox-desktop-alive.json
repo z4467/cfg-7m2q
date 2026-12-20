@@ -12,6 +12,15 @@
    "filterable": false
   },
   {
+   "key": "csp_mtzy_me",
+   "name": "🎬茅台资源",
+   "type": "cms",
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
    "key": "csp_ikunzy_com",
    "name": "🎬iKun资源",
    "type": "cms",
