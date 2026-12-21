@@ -48,15 +48,6 @@
    "filterable": false
   },
   {
-   "key": "csp_360zy_com",
-   "name": "🎬360 资源",
-   "type": "cms",
-   "api": "https://360zyzz.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_jszyapi_com",
    "name": "🎬极速资源",
    "type": "cms",
@@ -70,15 +61,6 @@
    "name": "🎬魔都资源",
    "type": "cms",
    "api": "https://www.mdzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_ffzyapi_com",
-   "name": "🎬非凡资源",
-   "type": "cms",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
