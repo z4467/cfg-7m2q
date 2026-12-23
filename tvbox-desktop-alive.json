@@ -30,15 +30,6 @@
    "filterable": false
   },
   {
-   "key": "csp_dyttzyapi_com",
-   "name": "🎬电影天堂",
-   "type": "cms",
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_cj_lzcaiji_com",
    "name": "🎬量子资源",
    "type": "cms",
@@ -160,15 +151,6 @@
    "name": "🎬魔都动漫",
    "type": "cms",
    "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_www_ryzyw_com",
-   "name": "🎬如意资源",
-   "type": "cms",
-   "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
