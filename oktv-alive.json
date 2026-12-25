@@ -42,6 +42,16 @@
    "detail": "http://caiji.dyttzyapi.com"
   },
   {
+   "key": "csp_cj_lzcaiji_com",
+   "name": "🎬量子资源",
+   "type": 1,
+   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://cj.lzcaiji.com"
+  },
+  {
    "key": "csp_360zy_com",
    "name": "🎬360 资源",
    "type": 1,
@@ -70,6 +80,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://www.moduzy.net"
+  },
+  {
+   "key": "csp_ffzyapi_com",
+   "name": "🎬非凡资源",
+   "type": 1,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://cj.ffzyapi.com"
   },
   {
    "key": "csp_bfzy_tv",
@@ -190,6 +210,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://www.haohuazy.com"
+  },
+  {
+   "key": "csp_lzizy_net",
+   "name": "🎬量子影视",
+   "type": 1,
+   "api": "https://cj.lziapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://lzizy.net"
   },
   {
    "key": "csp_zuidazy_co",
@@ -320,6 +350,16 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://apilsbzy1.com"
+  },
+  {
+   "key": "csp_xiaojizy_live",
+   "name": "🔞小鸡资源",
+   "type": 1,
+   "api": "https://api.xiaojizy.live/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://xiaojizy.live"
   },
   {
    "key": "csp_hsckzy_xyz",
