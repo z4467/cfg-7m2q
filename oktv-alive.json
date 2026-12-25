@@ -2,16 +2,6 @@
  "wallpaper": "",
  "sites": [
   {
-   "key": "csp_iqiyizyapi_com",
-   "name": "🎬-爱奇艺-",
-   "type": 1,
-   "api": "https://iqiyizyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "detail": "https://iqiyizyapi.com"
-  },
-  {
    "key": "csp_mtzy_me",
    "name": "🎬茅台资源",
    "type": 1,
