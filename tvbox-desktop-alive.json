@@ -3,10 +3,10 @@
  "name": "TVBox Desktop 电脑端配置（LunaTV 转换）",
  "sites": [
   {
-   "key": "csp_mtzy_me",
-   "name": "🎬茅台资源",
+   "key": "csp_iqiyizyapi_com",
+   "name": "🎬-爱奇艺-",
    "type": "cms",
-   "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
