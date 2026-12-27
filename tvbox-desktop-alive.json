@@ -12,10 +12,28 @@
    "filterable": false
   },
   {
+   "key": "csp_mtzy_me",
+   "name": "🎬茅台资源",
+   "type": "cms",
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
    "key": "csp_ikunzy_com",
    "name": "🎬iKun资源",
    "type": "cms",
    "api": "https://ikunzyapi.com/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_dyttzyapi_com",
+   "name": "🎬电影天堂",
+   "type": "cms",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -183,12 +201,30 @@
    "filterable": false
   },
   {
+   "key": "csp_zuidazy_co",
+   "name": "🎬最大点播",
+   "type": "cms",
+   "api": "https://zuidazy.me/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
    "key": "csp_wujinzy_com",
    "name": "🎬无尽影视",
    "type": "cms",
    "api": "https://api.wujinapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
+   "filterable": false
+  },
+  {
+   "key": "csp_1080zyk4_com",
+   "name": "🎬优质资源",
+   "type": "cms",
+   "api": "https://api.yzzy-api.com/inc/apijson.php",
+   "searchable": false,
+   "quickSearch": false,
    "filterable": false
   },
   {
