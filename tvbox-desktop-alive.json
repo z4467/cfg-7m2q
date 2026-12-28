@@ -192,21 +192,21 @@
    "filterable": false
   },
   {
+   "key": "csp_zuidazy_co",
+   "name": "🎬最大点播",
+   "type": "cms",
+   "api": "https://zuidazy.me/api.php/provide/vod",
+   "searchable": true,
+   "quickSearch": true,
+   "filterable": false
+  },
+  {
    "key": "csp_wujinzy_com",
    "name": "🎬无尽影视",
    "type": "cms",
    "api": "https://api.wujinapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_1080zyk4_com",
-   "name": "🎬优质资源",
-   "type": "cms",
-   "api": "https://api.yzzy-api.com/inc/apijson.php",
-   "searchable": false,
-   "quickSearch": false,
    "filterable": false
   },
   {
