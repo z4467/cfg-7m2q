@@ -75,15 +75,6 @@
    "filterable": false
   },
   {
-   "key": "csp_ffzyapi_com",
-   "name": "🎬非凡资源",
-   "type": "cms",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_bfzy_tv",
    "name": "🎬暴风资源",
    "type": "cms",
@@ -196,15 +187,6 @@
    "name": "🎬量子影视",
    "type": "cms",
    "api": "https://cj.lziapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_zuidazy_co",
-   "name": "🎬最大点播",
-   "type": "cms",
-   "api": "https://zuidazy.me/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
