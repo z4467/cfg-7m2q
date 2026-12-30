@@ -2,6 +2,16 @@
  "wallpaper": "",
  "sites": [
   {
+   "key": "csp_iqiyizyapi_com",
+   "name": "🎬-爱奇艺-",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://iqiyizyapi.com"
+  },
+  {
    "key": "csp_mtzy_me",
    "name": "🎬茅台资源",
    "type": 1,
@@ -22,14 +32,14 @@
    "detail": "https://ikunzy.com"
   },
   {
-   "key": "csp_360zy_com",
-   "name": "🎬360 资源",
+   "key": "csp_dyttzyapi_com",
+   "name": "🎬电影天堂",
    "type": 1,
-   "api": "https://360zyzz.com/api.php/provide/vod",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "detail": "https://360zy.com"
+   "detail": "http://caiji.dyttzyapi.com"
   },
   {
    "key": "csp_jszyapi_com",
@@ -152,6 +162,16 @@
    "detail": "https://caiji.moduapi.cc"
   },
   {
+   "key": "csp_www_ryzyw_com",
+   "name": "🎬如意资源",
+   "type": 1,
+   "api": "https://cj.rycjapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "detail": "https://www.ryzyw.com"
+  },
+  {
    "key": "csp_www_haohuazy_com",
    "name": "🎬豪华资源",
    "type": 1,
@@ -180,16 +200,6 @@
    "quickSearch": 1,
    "filterable": 0,
    "detail": "https://wujinzy.com"
-  },
-  {
-   "key": "csp_1080zyk4_com",
-   "name": "🎬优质资源",
-   "type": 1,
-   "api": "https://api.yzzy-api.com/inc/apijson.php",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 0,
-   "detail": "https://1080zyk4.com"
   },
   {
    "key": "csp_www_huyaapi_com",
@@ -230,6 +240,16 @@
    "quickSearch": 0,
    "filterable": 0,
    "detail": "https://kuaichezy.com"
+  },
+  {
+   "key": "csp_shandianzy_com",
+   "name": "🎬闪电资源",
+   "type": 1,
+   "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "detail": "https://shandianzy.com"
   },
   {
    "key": "csp_91md_me",
