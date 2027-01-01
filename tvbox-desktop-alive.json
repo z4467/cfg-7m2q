@@ -66,24 +66,6 @@
    "filterable": false
   },
   {
-   "key": "csp_ffzyapi_com",
-   "name": "🎬非凡资源",
-   "type": "cms",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_bfzy_tv",
-   "name": "🎬暴风资源",
-   "type": "cms",
-   "api": "https://bfzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_zuida_xyz",
    "name": "🎬最大资源",
    "type": "cms",
@@ -165,19 +147,19 @@
    "filterable": false
   },
   {
-   "key": "csp_www_haohuazy_com",
-   "name": "🎬豪华资源",
+   "key": "csp_www_ryzyw_com",
+   "name": "🎬如意资源",
    "type": "cms",
-   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
   },
   {
-   "key": "csp_zuidazy_co",
-   "name": "🎬最大点播",
+   "key": "csp_www_haohuazy_com",
+   "name": "🎬豪华资源",
    "type": "cms",
-   "api": "https://zuidazy.me/api.php/provide/vod",
+   "api": "https://hhzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -189,15 +171,6 @@
    "api": "https://api.wujinapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_1080zyk4_com",
-   "name": "🎬优质资源",
-   "type": "cms",
-   "api": "https://api.yzzy-api.com/inc/apijson.php",
-   "searchable": false,
-   "quickSearch": false,
    "filterable": false
   },
   {
