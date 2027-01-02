@@ -12,15 +12,6 @@
    "filterable": false
   },
   {
-   "key": "csp_mtzy_me",
-   "name": "🎬茅台资源",
-   "type": "cms",
-   "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
    "key": "csp_ikunzy_com",
    "name": "🎬iKun资源",
    "type": "cms",
@@ -79,15 +70,6 @@
    "name": "🎬魔都资源",
    "type": "cms",
    "api": "https://www.mdzyapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_ffzyapi_com",
-   "name": "🎬非凡资源",
-   "type": "cms",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
@@ -160,15 +142,6 @@
    "name": "🎬光速资源",
    "type": "cms",
    "api": "https://api.guangsuapi.com/api.php/provide/vod",
-   "searchable": true,
-   "quickSearch": true,
-   "filterable": false
-  },
-  {
-   "key": "csp_www_hongniuzy_com",
-   "name": "🎬红牛资源",
-   "type": "cms",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
    "searchable": true,
    "quickSearch": true,
    "filterable": false
